@@ -1,5 +1,5 @@
 /*
-quartzcron (v.0.1.2)
+quartzcron (v.0.1.3)
 */
 const {
         monthEnds,
@@ -497,7 +497,7 @@ const dow_solvers = [
         // const mat = val.match(/^([1-7])#([1-5])$/),
             res = [];
         d.setUTCDate(1);
-        let cursorDate = 1;
+        let cursorDate = 1,
             cursorDay = d.getUTCDay() + 1; // [0-6] -> [1,7]
         if (mat) {
             const wd = parseInt(mat[1], 10),

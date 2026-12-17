@@ -7,7 +7,7 @@
 
 
 # quartzcron  
-version: `0.1.2`   
+version: `0.1.3`   
 [CHANGELOG](https://github.com/fedeghe/quartzcron/blob/master/CHANGELOG.md) 
 
 
