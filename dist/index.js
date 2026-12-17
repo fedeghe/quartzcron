@@ -1,5 +1,5 @@
 /*
-quartzcron (v.0.1.2)
+quartzcron (v.0.1.3)
 */
 const {
         defaults,
